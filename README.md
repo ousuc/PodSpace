@@ -11,7 +11,7 @@
 </p>
 
 
-**A simple collaboration software.**
+**A simple meeting application.**
 <div align="center">
 
 ![Made with full~ love](https://img.shields.io/badge/MADE%20WITH-FULL~%20LOVE-ff69b4?style=for-the-badge)
@@ -23,7 +23,7 @@
 ---
 
 # <img src="https://img.shields.io/badge/软件介绍-2EA043?style=for-the-badge&logo=info&logoColor=white" align="absmiddle">
-这个是给小团队使用的协作平台软件，没有企业的臃肿功能。
+一个简单的会议软件。
 
 # <img src="https://img.shields.io/badge/系统支持-238636?style=for-the-badge&logo=windows&logoColor=white" align="absmiddle">
 本软件仅支持 Windows 64位平台 和 Linux平台，暂不支持macOS 版本。
